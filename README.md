@@ -16,23 +16,19 @@
 
 ## Git 驗收紀錄
 
-下列操作必須在你的 GitHub repo 實際完成後，才可勾選為已完成；README 不會把尚未發生的操作寫成既成事實。
+- 已有 5 筆有意義的初始 commit；另有 Skills A 分支 PR 合併紀錄。
+- 功能分支與 Pull Request：A 進度條版 [PR #1](https://github.com/john04111820/resume-portfolio/pull/1) 已合併回 main。
+- revert 練習：本機 clone 執行 `git revert` 回復暫時的技能條顏色調整；GitHub main 也保留對應的實驗與 Revert commit。Revert commit：`43bd44c`，實驗 commit：`e29dc64`。
+- A/B 版本：A 進度條版採用並合併；B 標籤雲版 [PR #2](https://github.com/john04111820/resume-portfolio/pull/2) 保留未合併作為比較紀錄。
+- GitHub Pages：已設定由 main 分支根目錄部署。公開網址：[網站預覽](https://john04111820.github.io/resume-portfolio/)。
 
-- [ ] 至少三次有意義的 commit。
-- [ ] 建立功能分支並推送，建立描述清楚的 Pull Request，再合併回 `main`。
-- [ ] 用 `git revert <commit>` 回復一個 commit，保留 revert commit，不使用 reset。
-- [ ] 為 Skills 建立 A 進度條版與 B 標籤雲版兩個分支，分別建立 PR；只合併一版，另一版保留未合併或關閉。
-- [ ] 用 `main` 啟用 GitHub Pages 並確認公開網址可開啟。
+### A/B 版本實驗說明
 
-### Revert 說明（完成操作後填寫）
+採用 A 進度條版，因為讀者能快速比較技能熟悉程度，且有明確的進度指示。B 標籤雲版更適合呈現具體技能關鍵字，但較難傳達熟悉程度，因此保留 PR #2 作為未採用版本。
 
-我在這次作業中使用 git revert 回復某個 commit，原因是＿＿＿＿。被回復的 commit 為＿＿＿＿，revert commit 為＿＿＿＿。
+### Revert 說明
 
-### A/B 版本實驗（實際操作後填寫）
-
-- A 進度條版 PR：＿＿＿＿；B 標籤雲版 PR：＿＿＿＿。
-- 採用＿＿版，原因是＿＿＿＿；未採用的＿＿版保留／關閉，原因是＿＿＿＿。
-
+我在這次作業中使用 git revert 回復技能進度條的暫時配色調整，原因是這個顏色變更沒有改善整體層級，保留原配色更一致。實驗 commit 是 `e29dc64`，revert commit 是 `43bd44c`。
 ## GitHub Pages
 
 在 GitHub repo 的 **Settings → Pages → Build and deployment** 選擇 **Deploy from a branch**，來源選 `main` 與 `/(root)`，儲存並等待部署完成。Pages 網址通常是 `https://<帳號>.github.io/<repo>/`；請以 Pages 設定頁顯示的網址為準。
