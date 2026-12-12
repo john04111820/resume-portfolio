@@ -1,0 +1,5 @@
+# User-specific images and local notes
+*.local
+.DS_Store
+Thumbs.db
+
