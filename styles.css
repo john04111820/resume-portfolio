@@ -24,7 +24,7 @@
 /* Soft evergreen marker for the active timeline point. */
 .timeline-item:first-child .timeline-pin{background:#91b99a;box-shadow:0 0 0 4px #91b99a38}
 /* Snowman cursor is limited to devices with a real hover pointer. */
-@media(hover:hover) and (pointer:fine){html,html *{cursor:url("assets/snowman-cursor.svg?v=carrot-2026") 2 2,auto}}
+@media(hover:hover) and (pointer:fine){html,html *{cursor:url("assets/snowman-cursor.svg?v=carrot-grip-2026") 2 2,auto}}
 .snowflake-particle{position:fixed;z-index:99;pointer-events:none;color:#fff;text-shadow:0 0 3px #47765a;font-size:10px;line-height:1;animation:soft-snowfall 1.15s ease-out forwards}
 @keyframes soft-snowfall{0%{opacity:0;transform:translate3d(0,-4px,0) rotate(0)}18%{opacity:.95}100%{opacity:0;transform:translate3d(var(--snow-drift),26px,0) rotate(75deg)}}
 @media(prefers-reduced-motion:reduce){.snowflake-particle{display:none;animation:none}}
