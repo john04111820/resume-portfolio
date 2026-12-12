@@ -4,3 +4,10 @@
 
 /* Keep the portrait proportional and show each PDF cover in full. */
 .photo-frame{width:clamp(210px,25vw,270px)}.portrait{height:auto;aspect-ratio:4/5}.portrait img{object-fit:cover;object-position:center 42%}.project-art{background:#f8f7f2}.project-thumbnail{object-fit:contain;object-position:center;transform:none!important}.project-art::after{display:none}.project-art .art-label,.project-art .art-caption{color:var(--ink);text-shadow:none;background:rgba(248,247,242,.92);padding:6px 8px;border-radius:2px}
+
+/* Christmas palette: evergreen, cranberry, and warm paper. */
+:root{--paper:#fbf8f0;--ink:#183e2d;--muted:#657568;--line:#d8e1d7;--lime:#bd3d45;--blue:#dcebdd;--pink:#f3dfdc}
+.site-header .brand span,.project-meta span:last-child{color:#b63840}
+.hero-stamp{color:#fff;box-shadow:0 5px 20px #bd3d4526}
+.contact-section{background:linear-gradient(135deg,#183e2d 0%,#22543c 70%,#742e36 100%)}
+.project-art{border:1px solid #d9dfd4}
