@@ -11,3 +11,10 @@
 .hero-stamp{color:#fff;box-shadow:0 5px 20px #bd3d4526}
 .contact-section{background:linear-gradient(135deg,#183e2d 0%,#22543c 70%,#742e36 100%)}
 .project-art{border:1px solid #d9dfd4}
+
+
+/* Replace the khaki page surfaces with clean white. */
+:root{--paper:#fff;--line:#e1e8e1}
+.intro-band,.experience-section{background:#fff}
+.project-art{background:#fff}
+.project-art .art-label,.project-art .art-caption{background:rgba(255,255,255,.94)}
